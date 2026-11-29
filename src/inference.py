@@ -25,7 +25,8 @@ from transformers import AutoModelForSequenceClassification, AutoTokenizer
 # Local folder (default): place modelo_entrenado_renato/ next to this file.
 # Hugging Face Hub: replace with the repo id, e.g.
 #   MODEL_PATH = "tu-usuario/gpt2-sentiment-amazon-v1"
-MODEL_PATH = "./modelo_entrenado_renato"
+MODEL_PATH = "natebraham744/gpt2-sentiment-amazon-v1"
+#Point inference to HF Hub model
 
 # Maximum token length. Matches the value used during training (Section 4 of
 # the notebook), so inference stays in-distribution.
