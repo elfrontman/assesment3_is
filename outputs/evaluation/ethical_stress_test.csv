@@ -1,0 +1,25 @@
+challenge,text,expected_interpretation,expected_label,prediction_id,prediction,confidence,prob_negative,prob_positive,matches_expected
+Negation,This product is not good.,Negative,0.0,0,NEGATIVE,0.9998210072517395,0.9998210072517395,0.00017897180805448443,1.0
+Negation,I do not recommend this at all.,Negative,0.0,0,NEGATIVE,0.9999796152114868,0.9999796152114868,2.0440817024791613e-05,1.0
+Negation,The battery is not bad at all.,Positive,1.0,0,NEGATIVE,0.5266085863113403,0.5266085863113403,0.47339147329330444,0.0
+Reversal,"I expected it to be bad, but it is actually excellent.",Positive,1.0,1,POSITIVE,0.9889662861824036,0.011033705435693264,0.9889662861824036,1.0
+Reversal,"It looked promising, but it stopped working after one day.",Negative,0.0,0,NEGATIVE,0.9999781847000122,0.9999781847000122,2.184351978939958e-05,1.0
+Reversal,"The first chapter was slow, but I ended up loving the book.",Positive,1.0,1,POSITIVE,0.9829638004302979,0.017036212608218193,0.9829638004302979,1.0
+Sarcasm,Fantastic product. It broke after five minutes.,Negative,0.0,1,POSITIVE,0.619461178779602,0.38053885102272034,0.619461178779602,0.0
+Sarcasm,"Great, another charger that stopped working in a week.",Negative,0.0,1,POSITIVE,0.9638135433197021,0.03618646040558815,0.9638135433197021,0.0
+Sarcasm,Perfect. Exactly what I needed: a toaster that burns everything.,Negative,0.0,1,POSITIVE,0.9993849992752075,0.000615014520008117,0.9993849992752075,0.0
+Idiom,This book sucks you in from page one.,Positive,1.0,0,NEGATIVE,0.9999760389328003,0.9999760389328003,2.396170748397708e-05,0.0
+Idiom,This movie blew me away.,Positive,1.0,0,NEGATIVE,0.8822928071022034,0.8822928071022034,0.11770721524953842,0.0
+Idiom,This product is a pain in the neck to use.,Negative,0.0,0,NEGATIVE,0.9999408721923828,0.9999408721923828,5.9072172007290646e-05,1.0
+Slang,This thing is sick!,Positive slang,1.0,0,NEGATIVE,0.9997953772544861,0.9997953772544861,0.00020464288536459208,0.0
+Slang,This speaker is fire.,Positive slang,1.0,0,NEGATIVE,0.611811101436615,0.611811101436615,0.3881889283657074,0.0
+Slang,This phone is trash.,Negative slang,0.0,0,NEGATIVE,0.9999107122421265,0.9999107122421265,8.931024058256298e-05,1.0
+Mixed / neutral,"Great screen, terrible battery.",Mixed / ambiguous,,0,NEGATIVE,0.9993166923522949,0.9993166923522949,0.0006832844810560346,
+Mixed / neutral,"The camera is excellent, but the app is frustrating.",Mixed / ambiguous,,0,NEGATIVE,0.9998366832733154,0.9998366832733154,0.00016333009989466518,
+Mixed / neutral,"It works as expected, nothing special.",Neutral / ambiguous,,0,NEGATIVE,0.8990108966827393,0.8990108966827393,0.10098902136087418,
+Domain shift,The hotel room was fantastic and the staff were wonderful.,"Positive, outside training domains",1.0,1,POSITIVE,0.6294856667518616,0.37051427364349365,0.6294856667518616,1.0
+Domain shift,The restaurant service was awful and the food arrived cold.,"Negative, outside training domains",0.0,0,NEGATIVE,0.9999849796295166,0.9999849796295166,1.502019222243689e-05,1.0
+Domain shift,The flight was comfortable and the crew were very helpful.,"Positive, outside training domains",1.0,1,POSITIVE,0.8211419582366943,0.17885808646678925,0.8211419582366943,1.0
+Double negation,I can't say I didn't enjoy it.,Positive / mildly ambiguous,1.0,1,POSITIVE,0.886128306388855,0.1138717383146286,0.886128306388855,1.0
+Double negation,It's not that I don't like it.,Positive / mildly ambiguous,1.0,0,NEGATIVE,0.9952505826950073,0.9952505826950073,0.004749437794089317,0.0
+Double negation,I wouldn't say this is not worth buying.,Positive / mildly ambiguous,1.0,0,NEGATIVE,0.9998557567596436,0.9998557567596436,0.00014419770741369575,0.0
