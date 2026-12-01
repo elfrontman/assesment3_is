@@ -412,58 +412,15 @@ assesment3_is/
 
 ## Team Contributions
 
-### Carlos – Data and Exploratory Data Analysis
-
-Primary responsibilities included:
-
-- data loading and organisation;
-- exploratory data analysis;
-- domain and class-distribution analysis;
-- duplicate analysis;
-- review-length analysis;
-- initial cleaning and data-quality investigation.
-
-### Heidy – Preprocessing and Hugging Face Preparation
-
-Primary responsibilities included:
-
-- train, validation and test splitting;
-- stratified dataset preparation;
-- GPT-2 tokenisation;
-- attention masks;
-- padding and truncation;
-- preparation of datasets for model training.
-
-### Renato – Model Training and Inference
-
-Primary responsibilities included:
-
-- model selection;
-- GPT-2 configuration;
-- fine-tuning;
-- validation;
-- training hyperparameters;
-- final model upload to Hugging Face;
-- reusable `src/inference.py` implementation.
-
-### Oscar – Independent Evaluation and Web Application
-
-Primary responsibilities included:
-
-- independent test-set evaluation;
-- accuracy, precision, recall and F1 analysis;
-- confusion matrix analysis;
-- product-domain analysis;
-- review-length analysis;
-- high-confidence error analysis;
-- manual error analysis;
-- exploratory ethical and robustness stress testing;
-- evaluation output generation;
-- Streamlit interface design and implementation;
-- input safeguards and responsible prediction communication;
-- application integration and functional testing.
+| Team Member | Primary Area |
+|---|---|
+| Carlos Vargas | Data preparation and exploratory data analysis |
+| Heidy Sanchez | Data preprocessing and Hugging Face tokenisation |
+| Renato Bustamante | GPT-2 fine-tuning, model training and inference |
+| Oscar Palacios | Independent evaluation, error analysis and Streamlit application |
 
 ---
+
 
 ## Responsible Use and Limitations
 
