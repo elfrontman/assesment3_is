@@ -37,19 +37,18 @@ st.set_page_config(
 # Renato developed src/inference.py as part of the model-training component.
 # This app reuses that function rather than duplicating the model code.
 #
-# The try/except also allows this branch to fail clearly while Renato's
-# inference module is still waiting to be merged into the shared repository.
+# Provide a clear message if the inference component or one of its
+# required dependencies cannot be loaded.
 try:
     from src.inference import MAX_LENGTH, predict_sentiment, tokenizer
 
-except ModuleNotFoundError:
+except ImportError:
     st.error(
-        "The inference module is not available in this branch yet. "
-        "The model-training pull request must be merged before the app "
-        "can perform predictions."
+        "The inference module could not be loaded. "
+        "Ensure that src/inference.py and the required dependencies "
+        "are available."
     )
     st.stop()
-
 
 # ---------------------------------------------------------------------------
 # 3. Application header
