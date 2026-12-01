@@ -8,7 +8,7 @@ jupyter>=1.0.0
 ipykernel>=6.25.0
 
 # Hugging Face model training and evaluation
-transformers>=4.40,<6.0
+transformers>=4.40,<5.0
 datasets>=4.8,<6.0
 evaluate>=0.4,<0.5
 accelerate>=1.0,<2.0
