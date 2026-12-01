@@ -1,0 +1,7 @@
+category,count,percentage
+Possible label / data-quality issue,8,40.0
+Mixed / ambiguous sentiment,8,40.0
+Sarcasm / complex language,1,5.0
+Long review / truncation,1,5.0
+Unexplained model error,1,5.0
+Aspect / target mismatch,1,5.0
