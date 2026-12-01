@@ -70,10 +70,62 @@ st.caption(
 
 
 # ---------------------------------------------------------------------------
-# 4. Review input
+# 4. Review input and demonstration examples
 # ---------------------------------------------------------------------------
-# A text area allows the user to enter a complete product review rather
-# than restricting the interface to a short single-line input.
+# Store the review text in Streamlit session state so that example buttons
+# can populate the text area automatically during demonstrations.
+if "review_text" not in st.session_state:
+    st.session_state.review_text = ""
+
+
+# This helper function updates the review input when an example button
+# is selected. Using session state avoids manually retyping demonstration
+# reviews during testing or the assessment presentation.
+def load_example(example_text):
+    st.session_state.review_text = example_text
+
+
+# Provide a small set of examples representing different sentiment cases.
+# These examples are for interface demonstration only and are not part of
+# the model evaluation dataset.
+st.write("**Try an example:**")
+
+example_col1, example_col2, example_col3 = st.columns(3)
+
+with example_col1:
+    st.button(
+        "👍 Positive",
+        on_click=load_example,
+        args=(
+            "This product is amazing, works perfectly and I would definitely recommend it.",
+        ),
+        use_container_width=True,
+    )
+
+with example_col2:
+    st.button(
+        "👎 Negative",
+        on_click=load_example,
+        args=(
+            "Terrible quality. It stopped working after one day and I would not recommend it.",
+        ),
+        use_container_width=True,
+    )
+
+with example_col3:
+    st.button(
+        "⚖️ Mixed",
+        on_click=load_example,
+        args=(
+            "The screen looks great, but the battery life is disappointing.",
+        ),
+        use_container_width=True,
+    )
+
+
+# A text area allows the user to enter or edit a complete product review.
+# The key connects the widget to the session-state value used by the
+# demonstration buttons above.
 review = st.text_area(
     "Review text",
     height=180,
@@ -81,7 +133,9 @@ review = st.text_area(
         "Example: This product works really well "
         "and I would recommend it."
     ),
+    key="review_text",
 )
+
 
 # Remove leading and trailing whitespace so that an input containing only
 # spaces is not treated as a valid review.
@@ -118,7 +172,6 @@ else:
 # Display the token count so that the user can understand how close the
 # review is to the model's supported input limit.
 st.caption(f"GPT-2 tokens: {token_count} / {MAX_LENGTH}")
-
 
 # ---------------------------------------------------------------------------
 # 6. Input-length safeguards
